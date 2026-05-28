@@ -1,0 +1,62 @@
+{
+    "Royal Challengers Bengaluru": {
+        "recent_form": 0.8,
+        "overall_win_rate": 0.49454545454545457,
+        "avg_runs": 186.1,
+        "avg_wickets": 6.066666666666666
+    },
+    "Delhi Capitals": {
+        "recent_form": 0.26666666666666666,
+        "overall_win_rate": 0.44280442804428044,
+        "avg_runs": 174.48275862068965,
+        "avg_wickets": 6.0344827586206895
+    },
+    "Gujarat Titans": {
+        "recent_form": 0.5333333333333333,
+        "overall_win_rate": 0.609375,
+        "avg_runs": 182.66666666666666,
+        "avg_wickets": 5.888888888888889
+    },
+    "Punjab Kings": {
+        "recent_form": 0.6,
+        "overall_win_rate": 0.45724907063197023,
+        "avg_runs": 179.65625,
+        "avg_wickets": 6.1875
+    },
+    "Rajasthan Royals": {
+        "recent_form": 0.4,
+        "overall_win_rate": 0.49166666666666664,
+        "avg_runs": 181.0344827586207,
+        "avg_wickets": 5.655172413793103
+    },
+    "Sunrisers Hyderabad": {
+        "recent_form": 0.4666666666666667,
+        "overall_win_rate": 0.4492753623188406,
+        "avg_runs": 185.7,
+        "avg_wickets": 5.7
+    },
+    "Kolkata Knight Riders": {
+        "recent_form": 0.26666666666666666,
+        "overall_win_rate": 0.5018587360594795,
+        "avg_runs": 172.92592592592592,
+        "avg_wickets": 7.074074074074074
+    },
+    "Mumbai Indians": {
+        "recent_form": 0.5333333333333333,
+        "overall_win_rate": 0.5390070921985816,
+        "avg_runs": 182.66666666666666,
+        "avg_wickets": 6.7
+    },
+    "Lucknow Super Giants": {
+        "recent_form": 0.4,
+        "overall_win_rate": 0.5079365079365079,
+        "avg_runs": 186.25,
+        "avg_wickets": 5.392857142857143
+    },
+    "Chennai Super Kings": {
+        "recent_form": 0.3333333333333333,
+        "overall_win_rate": 0.5603112840466926,
+        "avg_runs": 177.32142857142858,
+        "avg_wickets": 5.785714285714286
+    }
+}
